@@ -1,0 +1,13 @@
+{
+  "name": "multi-page-express-app",
+  "version": "1.0.0",
+  "description": "A multi-page web application using NodeJS and Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "ejs": "^3.1.10"
+  }
+}

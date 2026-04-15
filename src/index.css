@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #fdfdf8; /* Brentiny light beige */
+  color: #1a1a1a;
+}
+
+@layer components {
+  .btn-black {
+    @apply bg-black text-white px-8 py-4 font-bold uppercase tracking-widest hover:bg-gray-800 transition-all active:scale-[0.98];
+  }
+  
+  .badge-new {
+    @apply absolute top-2 left-2 bg-black text-white text-[10px] font-bold px-2 py-1 uppercase tracking-tighter;
+  }
+}
